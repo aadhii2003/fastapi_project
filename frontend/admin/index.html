@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>D4D - Admin Login</title>
+  <link rel="stylesheet" href="/admin-frontend/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-card">
+      <div class="logo">D4D</div>
+      <h1>Admin Portal</h1>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" required placeholder="admin@example.com" />
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" required placeholder="••••••••" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; padding: 0.9rem; margin-top: 1rem;">
+          Sign In
+        </button>
+        <p id="msg" class="text-danger mt-1"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="/admin-frontend/app.js"></script>
+</body>
+</html>
